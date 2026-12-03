@@ -156,3 +156,4 @@ html{scroll-padding-top:95px}.wrap{width:calc(100% - 40px)}.header{min-height:76
 .case-engineering>summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
 .case-engineering[open]>summary{border-bottom:1px solid var(--line)}
 .case-engineering>.technical-notes{margin-top:28px;padding-bottom:30px}
+.figure-open{display:table;margin-top:10px;font-size:.875rem;line-height:1.5}
